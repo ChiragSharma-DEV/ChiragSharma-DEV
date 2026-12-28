@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 142" width="880" height="142" role="img" aria-label="Peer-Reviewed Research Publications: Acroset 2026 and ICTBIG 2026">
+  <defs>
+    <style>
+      :root {
+        --card-1: #14221D;
+        --card-2: #241D16;
+        --border-1: rgba(52, 211, 153, 0.50);
+        --border-2: rgba(245, 158, 11, 0.50);
+        --pill-1-bg: rgba(52, 211, 153, 0.14);
+        --pill-2-bg: rgba(245, 158, 11, 0.14);
+        --text: #FFFFFF;
+        --muted: #A1A1AA;
+        --mint: #34D399;
+        --amber: #F59E0B;
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --card-1: #F0FDF4;
+          --card-2: #FFFBEB;
+          --border-1: rgba(4, 120, 87, 0.35);
+          --border-2: rgba(180, 83, 9, 0.35);
+          --pill-1-bg: rgba(4, 120, 87, 0.10);
+          --pill-2-bg: rgba(180, 83, 9, 0.10);
+          --text: #1F2328;
+          --muted: #57606A;
+          --mint: #047857;
+          --amber: #B45309;
+        }
+      }
+
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Paper 1: Acroset 2026 -->
+  <g>
+    <rect x="1" y="1" width="428" height="140" rx="16" fill="var(--card-1)" stroke="var(--border-1)" stroke-width="1.5"/>
+    <rect x="20" y="18" width="142" height="22" rx="11" fill="var(--pill-1-bg)" stroke="var(--border-1)"/>
+    <text x="91" y="33" text-anchor="middle" fill="var(--mint)" font-size="10.5" font-weight="700" class="mono">ACROSET 2026</text>
+    <text x="410" y="33" text-anchor="end" fill="var(--muted)" font-size="10.5" class="mono">MULTIMODAL AI</text>
+    <text x="20" y="66" fill="var(--text)" font-size="15.5" font-weight="700" class="sans">A Multimodal AI-Based Smart Glasses Framework</text>
+    <text x="20" y="86" fill="var(--text)" font-size="15.5" font-weight="700" class="sans">for Predictive Navigation &amp; Environmental Awareness</text>
+    <text x="20" y="116" fill="var(--muted)" font-size="11.5" class="mono">Wearable Computer Vision · Real-Time Spatial Guidance</text>
+  </g>
+
+  <!-- Paper 2: ICTBIG 2026 -->
+  <g>
+    <rect x="451" y="1" width="428" height="140" rx="16" fill="var(--card-2)" stroke="var(--border-2)" stroke-width="1.5"/>
+    <rect x="470" y="18" width="136" height="22" rx="11" fill="var(--pill-2-bg)" stroke="var(--border-2)"/>
+    <text x="538" y="33" text-anchor="middle" fill="var(--amber)" font-size="10.5" font-weight="700" class="mono">ICTBIG 2026</text>
+    <text x="860" y="33" text-anchor="end" fill="var(--muted)" font-size="10.5" class="mono">FORMAL SYSTEMS</text>
+    <text x="470" y="66" fill="var(--text)" font-size="15.5" font-weight="700" class="sans">Formal Design of an Automated Toll Collection</text>
+    <text x="470" y="86" fill="var(--text)" font-size="15.5" font-weight="700" class="sans">System Using Deterministic Finite Automata (DFA)</text>
+    <text x="470" y="116" fill="var(--muted)" font-size="11.5" class="mono">Automata Theory · Verifiable State Transitions</text>
+  </g>
+</svg>

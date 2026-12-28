@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-label="Global Hackathon Honors: Google Solution Challenge 2026 Top 106 of 85,000 and AI for Bharat Top 600 of 96,000">
+  <defs>
+    <style>
+      :root {
+        --card-1: #1F1B29;
+        --card-2: #172126;
+        --border-1: rgba(167, 139, 250, 0.55);
+        --border-2: rgba(56, 189, 248, 0.55);
+        --pill-1-bg: rgba(167, 139, 250, 0.16);
+        --pill-2-bg: rgba(56, 189, 248, 0.16);
+        --text: #FFFFFF;
+        --dim: #D4D4D8;
+        --violet: #A78BFA;
+        --sky: #38BDF8;
+        --amber: #F59E0B;
+        --mint: #34D399;
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root {
+          --card-1: #F8F5FF;
+          --card-2: #F0F9FF;
+          --border-1: rgba(109, 40, 217, 0.35);
+          --border-2: rgba(3, 105, 161, 0.35);
+          --pill-1-bg: rgba(109, 40, 217, 0.10);
+          --pill-2-bg: rgba(3, 105, 161, 0.10);
+          --text: #1F2328;
+          --dim: #424A53;
+          --violet: #6D28D9;
+          --sky: #0369A1;
+          --amber: #B45309;
+          --mint: #047857;
+        }
+      }
+
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .badge-wipe { opacity: 0; clip-path: inset(0 100% 0 0); animation: wipe 420ms cubic-bezier(0.22, 1, 0.36, 1) 120ms forwards; }
+      @keyframes wipe { to { opacity: 1; clip-path: inset(0 0% 0 0); } }
+      @media (prefers-reduced-motion: reduce) {
+        .badge-wipe { animation: none !important; opacity: 1 !important; clip-path: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left: Google Solution Challenge 2026 -->
+  <g>
+    <rect x="1" y="1" width="428" height="130" rx="16" fill="var(--card-1)" stroke="var(--border-1)" stroke-width="1.5"/>
+    <g class="badge-wipe">
+      <rect x="20" y="18" width="210" height="22" rx="11" fill="var(--pill-1-bg)" stroke="var(--border-1)"/>
+      <text x="125" y="33" text-anchor="middle" fill="var(--violet)" font-size="10.5" font-weight="700" class="mono">GLOBAL SEMI-FINALIST</text>
+    </g>
+    <text x="410" y="33" text-anchor="end" fill="var(--amber)" font-size="11" font-weight="700" class="mono">TOP 106 / 85,000</text>
+    <text x="20" y="68" fill="var(--text)" font-size="18" font-weight="800" class="sans">Google Solution Challenge 2026</text>
+    <text x="20" y="92" fill="var(--dim)" font-size="12.5" class="sans">Ranked Top 106 globally out of 85,000+ registrations</text>
+    <text x="20" y="110" fill="var(--mint)" font-size="11.5" font-weight="600" class="mono">Project: DecisionTwin (AI Governance &amp; Bias)</text>
+  </g>
+
+  <!-- Right: AI for Bharat -->
+  <g>
+    <rect x="451" y="1" width="428" height="130" rx="16" fill="var(--card-2)" stroke="var(--border-2)" stroke-width="1.5"/>
+    <g class="badge-wipe">
+      <rect x="470" y="18" width="196" height="22" rx="11" fill="var(--pill-2-bg)" stroke="var(--border-2)"/>
+      <text x="568" y="33" text-anchor="middle" fill="var(--sky)" font-size="10.5" font-weight="700" class="mono">PROTOTYPE ROUND</text>
+    </g>
+    <text x="860" y="33" text-anchor="end" fill="var(--mint)" font-size="11" font-weight="700" class="mono">TOP 600 / 96,000</text>
+    <text x="470" y="68" fill="var(--text)" font-size="18" font-weight="800" class="sans">AI for Bharat Hackathon</text>
+    <text x="470" y="92" fill="var(--dim)" font-size="12.5" class="sans">Selected among top 600 of 96,000+ developers</text>
+    <text x="470" y="110" fill="var(--amber)" font-size="11.5" font-weight="600" class="mono">Project: Nyaya-Sahayak (AWS Legal GenAI)</text>
+  </g>
+</svg>

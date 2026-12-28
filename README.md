@@ -1,268 +1,132 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Chirag%20Sharma&fontSize=64&animation=twinkling" alt="Chirag Sharma profile header" />
-</p>
+<div align="center">
 
-<h3 align="center">
-  <samp>
-    &gt; Hey There!, I am
-    <b><a target="_blank" href="https://www.linkedin.com/in/chirag-sharma2005/">Chirag Sharma</a></b>
-  </samp>
-</h3>
+# Chirag Sharma
 
-<p align="center">
-  <samp>
-    「 CSE student building secure, reliable, and verifiable software systems &amp; applied medical AI 」
-  </samp>
-</p>
+**Full-Stack, AWS & GenAI Engineer** · B.Tech CSE (2024–2028) at Acropolis Institute of Technology & Research
+Software Lead @ ACM Student Chapter · **Google Solution Challenge 2026 Global Semi-Finalist (Top 106 / 85,000)**
 
-<p align="center">
-  <a href="#-technologies-projects-and-domains"><b>Technologies</b></a>
-  &nbsp;·&nbsp;
-  <a href="#-featured-projects"><b>Featured Projects</b></a>
-  &nbsp;·&nbsp;
-  <a href="#-vital-statistics"><b>Stats</b></a>
-  &nbsp;·&nbsp;
-  <a href="#-collaboration"><b>Contact</b></a>
-</p>
+`📍 Indore, India (IST · UTC+5:30)` · `Open to SWE / Backend / Cloud & AI Internships (Remote & Relocation)`
 
-<p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Section divider" />
-</p>
+[GitHub](https://github.com/ChiragSharma-DEV) · [LinkedIn](https://www.linkedin.com/in/chirag-sharma2005/) · [Email](mailto:chiragsharma9998@gmail.com) · [Repositories](https://github.com/ChiragSharma-DEV?tab=repositories)
 
-<p align="center">
-  <img src="./assets/hero-banner.svg" width="94%" alt="Chirag Sharma — Systems, Formal Verification & Applied ML" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Section divider" />
-</p>
-
-# 🛠 Technologies, Projects, and Domains
-
-<table border="0" cellspacing="10" cellpadding="0">
-<tr>
-
-<!-- LEFT: TECHNOLOGIES (Real Devicon Logo Grid) -->
-<td width="440" valign="top" align="center">
-
-<h3>🛠 Technologies</h3>
 <br />
 
-<table align="center" cellspacing="0" cellpadding="8">
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="32" alt="TypeScript" title="TypeScript" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="32" alt="JavaScript" title="JavaScript" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="32" alt="Python" title="Python" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="32" alt="Java" title="Java" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="32" alt="Dart / Flutter" title="Dart / Flutter" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="32" alt="React" title="React" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="32" alt="Next.js" title="Next.js" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="32" alt="Tailwind CSS" title="Tailwind CSS" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="32" alt="Three.js" title="Three.js" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="32" alt="Vite" title="Vite" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="32" alt="Node.js" title="Node.js" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="32" alt="FastAPI" title="FastAPI" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="32" alt="Spring Boot" title="Spring Boot" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="32" alt="PostgreSQL" title="PostgreSQL" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="32" alt="MongoDB" title="MongoDB" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="32" alt="Docker" title="Docker" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="32" alt="Google Cloud / Vertex AI" title="Google Cloud / Vertex AI" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="32" alt="scikit-learn" title="scikit-learn" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="32" alt="NumPy" title="NumPy" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="32" alt="Pandas" title="Pandas" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" width="32" alt="Playwright" title="Playwright" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" width="32" alt="Vitest" title="Vitest" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="32" alt="Pytest" title="Pytest" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="32" alt="Nginx" title="Nginx" /></td>
-    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bun/bun-original.svg" width="32" alt="Bun" title="Bun" /></td>
-  </tr>
-</table>
+<img src="./assets/hero-banner.svg" width="100%" alt="Chirag Sharma — Full-Stack, AWS, and Applied GenAI Engineer" />
 
-</td>
+</div>
 
-<!-- MIDDLE: PROJECTS PANEL -->
-<td width="250" valign="top" align="center">
+---
 
-<h3>🧪 Projects</h3>
-<br />
+## Featured Projects
 
-<a href="#-featured-projects">
-  <img src="./assets/projects-panel.svg" width="230" alt="Featured Projects navigation panel" />
-</a>
+### 1. [Nyaya-Sahayak](https://github.com/ChiragSharma-DEV?tab=repositories) — *Team Lead & Developer*
+- **Problem:** Manual contradiction detection and precedent lookup slow down Indian judicial research and legal drafting.
+- **Stack:** `AWS Bedrock`, `Textract`, `Lambda`, `OpenSearch`, `DynamoDB`, `API Gateway`, `Cognito`, `KMS`, `CloudTrail`, `CloudFront`, `AWS CDK`
+- **Outcome:** Built an end-to-end serverless legal RAG and drafting pipeline with IaC provisioning (`AWS CDK`), encrypted storage (`KMS`), and audit logging (`CloudTrail`).
 
-</td>
+### 2. [DecisionTwin](https://github.com/ChiragSharma-DEV/Decision-Twin) — *AI & Backend Architect*
+- **Problem:** Evaluating ML models for algorithmic bias and regulatory compliance often requires exposing sensitive data to external APIs.
+- **Stack:** `Python`, `FastAPI`, `Node.js`, `Gemma 2 (Ollama)`, `Gemini 1.5 Pro`, `Vertex AI`, `React`, `PostgreSQL`, `scikit-learn`
+- **Outcome:** **Global Semi-Finalist, Google Solution Challenge 2026 (Top 106 of 85,000+ registrations)** — orchestrates dual-backend AI agents for local privacy-preserving stress tests and RBI-compliant audit reports.
 
-<!-- RIGHT: FOCUS DOMAINS PANEL -->
-<td width="250" valign="top" align="center">
+### 3. [Manasvi-Foods](https://github.com/ChiragSharma-DEV/Manasvi-Foods) — *Full-Stack Engineer*
+- **Problem:** Multi-tenant restaurant operations require strict data isolation, offline resilience, and accurate GST billing.
+- **Stack:** `React`, `TypeScript`, `Node.js`, `Express`, `PostgreSQL (RLS)`, `Docker`, `PWA`, `Vitest`, `Playwright`
+- **Outcome:** Shipped a production-grade QR ordering, inventory, and GST platform backed by **300+ unit & concurrency tests** and end-to-end Playwright coverage.
 
-<h3>🧠 Focus Domains</h3>
-<br />
-
-<a href="#-collaboration">
-  <img src="./assets/domains-panel.svg" width="230" alt="Focus Domains navigation panel" />
-</a>
-
-</td>
-
-</tr>
-</table>
+### 4. [Hackove](https://github.com/ChiragSharma-DEV/Hackove) — *Platform Engineer*
+- **Problem:** Running hackathons across team formation, submissions, judging, and live leaderboards fragments across disconnected tools.
+- **Stack:** `Next.js`, `React`, `TypeScript`, `Bun`, `Turborepo`, `PostgreSQL`, `Drizzle ORM`, `Better Auth`, `Docker Compose`
+- **Outcome:** Built a containerized monorepo with role-based authorization, automated SQL migrations/seeding, similarity detection, and API integrity tests.
 
 <details>
-  <summary><b>View complete 9-area stack</b> (Languages, Frontend, Backend, Databases, AI/ML, APIs, DevOps, Testing, Tooling)</summary>
+  <summary>Additional shipped project &amp; deep architecture notes (AGNITIA-TERRA06)</summary>
 
-<br />
+- **[AGNITIA-TERRA06](https://github.com/ChiragSharma-DEV/AGNITIA-TERRA06)** — Infrastructure and energy forecasting platform using `FastAPI`, `LightGBM`, `scikit-learn`, `PostgreSQL`, `Next.js`, and `Docker Compose` with replay demos and geospatial analytics.
+- **Security & Verification Practices:** PostgreSQL Row-Level Security (RLS) for multi-tenant isolation, JWT/OAuth2/Better Auth RBAC, property-based testing (`fast-check`), and containerized test environments (`Testcontainers`, `MongoDB Memory Server`).
 
-| Area | Tools &amp; Technologies |
+</details>
+
+---
+
+## Core Tech Stack
+
+| Area | Primary Technologies |
 | :--- | :--- |
-| **Languages** | JavaScript, TypeScript, Python, Java, SQL, Dart/Flutter, HTML, CSS |
-| **Frontend** | React, Next.js, Vite, Tailwind CSS, PWA, Zustand, TanStack Query, shadcn/ui, Base UI, Tiptap, Three.js, React Three Fiber, D3.js, Leaflet, Recharts, GSAP, Framer Motion, Dexie |
-| **Backend** | Node.js, Express, Spring Boot, FastAPI, Flask, Streamlit, Gunicorn, Java Maven, Socket.IO |
-| **Databases** | MongoDB, MongoDB Atlas, Mongoose, PostgreSQL, Supabase, SQLite, H2, Drizzle ORM, JPA/Hibernate, SQLModel |
-| **AI / ML** | Google Gemini, Google Generative AI, Vertex AI, Google AI Studio, LlamaIndex, Sentence Transformers, FAISS, XGBoost, LightGBM, scikit-learn, Fairlearn, NumPy, Pandas, Pvlib |
-| **APIs &amp; Services** | Google Maps, Firebase, Twilio, JWT, OAuth2, Better Auth, Supabase Auth, PDFKit, QRCode, Google Cloud |
-| **DevOps &amp; Deploy** | Docker, Docker Compose, Render, Vercel, Google Cloud Platform, Nginx, Bun, npm, Maven, Turborepo, Python venv |
-| **Testing** | Jest, Vitest, Playwright, Pytest, Supertest, Mocha, Sinon, Fast-check, MongoDB Memory Server, Testcontainers |
-| **Developer Tools** | ESLint, Prettier, Biome, Ruff, Husky, TypeScript, VS Code configuration, OpenCode CLI, Antigravity CLI, Watcher CLI |
-
-</details>
-
-<p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Section divider" />
-</p>
-
-## 🚀 Featured Projects
-
-<table width="100%" border="0" cellspacing="8" cellpadding="0">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/ChiragSharma-DEV/Decision-Twin">
-        <img src="./assets/project-decision-twin.svg" width="100%" alt="" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/ChiragSharma-DEV/Manasvi-Foods">
-        <img src="./assets/project-manasvi-foods.svg" width="100%" alt="" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/ChiragSharma-DEV/Hackove">
-        <img src="./assets/project-hackove.svg" width="100%" alt="" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/ChiragSharma-DEV/AGNITIA-TERRA06">
-        <img src="./assets/project-agnitia.svg" width="100%" alt="" />
-      </a>
-    </td>
-  </tr>
-</table>
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `Java` · `C/C++` · `SQL` |
+| **Cloud & AWS** | `AWS Bedrock` · `Lambda` · `Textract` · `OpenSearch` · `DynamoDB` · `API Gateway` · `Cognito` · `KMS` · `AWS CDK` · `GCP` |
+| **Backend & Data** | `Node.js` · `Express.js` · `FastAPI` · `Spring Boot` · `PostgreSQL` · `MongoDB` · `Drizzle ORM` |
+| **Frontend** | `React` · `Next.js` · `Vite` · `Tailwind CSS` · `TanStack Query` · `GSAP` |
+| **AI / ML** | `Multi-Agent LLMs` · `Gemini API` · `Vertex AI` · `Ollama (Gemma 2)` · `scikit-learn` · `LightGBM` · `FAISS` |
+| **Testing & DevOps** | `Docker` · `Docker Compose` · `Playwright` · `Vitest` · `Pytest` · `GitHub Actions` · `Linux` |
 
 <details>
-  <summary><b>Read architecture &amp; verification highlights for all 4 projects</b></summary>
+  <summary>Full 9-area tool &amp; framework directory</summary>
 
-<br />
-
-- **[Decision-Twin](https://github.com/ChiragSharma-DEV/Decision-Twin)** *(Top 106 Globally &amp; Global Semifinalist)* — Prediction &amp; fairness-analysis workflows evaluating model tradeoffs, reliability, and responsible AI using Google Vertex AI, FastAPI, React, PostgreSQL, and scikit-learn.
-- **[Manasvi-Foods](https://github.com/ChiragSharma-DEV/Manasvi-Foods)** — Restaurant operations platform with JWT RBAC, PostgreSQL Row-Level Security (RLS), tenant isolation, QR ordering, GST reporting, Docker, PWA, and **300+ unit/concurrency tests** + Playwright E2E coverage.
-- **[Hackove](https://github.com/ChiragSharma-DEV/Hackove)** — Monorepo event platform (Next.js, Bun, Turborepo, Drizzle ORM, Better Auth) with team pairing, rich-text editing, judging, leaderboards, and Docker Compose acceptance scripts.
-- **[AGNITIA-TERRA06](https://github.com/ChiragSharma-DEV/AGNITIA-TERRA06)** — Infrastructure &amp; energy forecasting platform combining FastAPI prediction APIs, LightGBM/scikit-learn pipelines, replay demos, and Next.js dashboards.
+- **AWS:** S3, Lambda, Textract, Bedrock, OpenSearch, DynamoDB, Translate, API Gateway, CloudFront, KMS, CloudTrail, Cognito, AWS CDK
+- **Languages:** Python, TypeScript, JavaScript, Java, C/C++, SQL, Dart/Flutter, HTML, CSS
+- **Frontend:** React, Next.js, Vite, Tailwind CSS, PWA, Zustand, TanStack Query, shadcn/ui, Base UI, Tiptap, Three.js, React Three Fiber, D3.js, Leaflet, Recharts, GSAP, Framer Motion, Dexie
+- **Backend:** Node.js, Express.js, Spring Boot, FastAPI, Flask, Streamlit, Gunicorn, Java Maven, Socket.IO
+- **Databases & ORMs:** PostgreSQL, Supabase, MongoDB, MongoDB Atlas, Mongoose, DynamoDB, SQLite, H2, Drizzle ORM, JPA/Hibernate, SQLModel
+- **AI / ML:** Google Gemini, Vertex AI, Google AI Studio, Ollama, OpenRouter, Gemma 2, LlamaIndex, Sentence Transformers, FAISS, XGBoost, LightGBM, scikit-learn, Fairlearn, NumPy, Pandas, NetworkX, Pvlib
+- **Security & Auth:** Ethical Hacking, CTFs, Compliance Frameworks & Standards, JWT, OAuth2, Better Auth, Supabase Auth, Firebase
+- **Testing & Tooling:** Playwright, Vitest, Jest, Pytest, Supertest, Mocha, Sinon, Fast-check, Testcontainers, MongoDB Memory Server, ESLint, Prettier, Biome, Ruff, Husky, Postman
 
 </details>
 
-<p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Section divider" />
-</p>
+---
 
-### 📊 Vital Statistics
+## Experience & Leadership
 
-<table width="100%" border="0" cellspacing="8" cellpadding="0">
-  <tr>
-    <td width="46%" align="center" valign="middle">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=ChiragSharma-DEV&theme=radical&hide_border=true" width="100%" alt="" />
-    </td>
-    <td width="54%" align="center" valign="middle">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChiragSharma-DEV&theme=radical" width="100%" alt="" />
-    </td>
-  </tr>
-</table>
+- **Software Lead — ACM Student Chapter, Acropolis Institute of Technology & Research** (`Oct 2026 – Present`)
+  Lead the chapter's software projects, engineering standards, and technical activities for student developers.
+- **Cybersecurity Engineer — ACM Student Chapter, Acropolis Institute of Technology & Research** (`Oct 2025 – Oct 2026`)
+  Organized **Hackathon Prayatna 3.0** (`1,600+` online registrations, `250+` offline participants) and ran a **Capture the Flag (CTF)** competition (`200+` registrations) alongside hands-on security labs.
+
+---
+
+## Hackathons & Research
 
 <p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="Section divider" />
+  <img src="./assets/hackathon-global.svg" width="100%" alt="Global Hackathon Honors: Google Solution Challenge 2026 Top 106 of 85,000 and AI for Bharat Top 600 of 96,000" />
 </p>
 
-<table width="100%" border="0" cellspacing="10" cellpadding="0">
-<tr>
+### National Hackathon Awards
+- **1st Prize — Prelude to Codespire 3.0:** Built and presented *RepoMind* within the hackathon timeframe.
+- **2nd Prize — Gemini Builder Day:** Built *Aura* with a focus on responsive UI/UX engineering.
+- **3rd Prize — Hackvento (IET DAVV):** Developed *JalRakshak*, a high-impact technical prototype.
+- **Finalist — MSME Idea Hackathon 6.0:** Built *SatyaFlow*, an AI-powered RegTech & AML intelligence platform.
+- **Top 20 Finalist — Solvex E-Summit (600+ teams):** Pitched a startup product directly to Venture Capitalists.
 
-<!-- LEFT: COLLAB -->
-<td width="33%" valign="top">
+### Research Publications
+<p align="center">
+  <img src="./assets/research-highlights.svg" width="100%" alt="Research Publications: A Multimodal AI-Based Smart Glasses Framework (Acroset 2026) and Formal Design of an Automated Toll Collection System Using DFA (ICTBIG 2026)" />
+</p>
 
-<h2>🤝 Collaboration</h2>
+---
 
-I’m open to collaborating on:
+## Education & Certifications
 
-<ul>
-  <li>Operating kernels &amp; compilers</li>
-  <li>Formal verification &amp; program correctness</li>
-  <li>Adversarial security &amp; reliable systems</li>
-  <li>Medical imaging &amp; lung CT classification</li>
-</ul>
+- **B.Tech, Computer Science & Engineering** — Acropolis Institute of Technology & Research (`2024 – 2028`) · `CGPA 7.30`
+- **Diploma, Computer Science & Engineering** — Dhar Polytechnic College, Dhar, MP (`2025`) · `CGPA 8.01`
 
-</td>
+<details>
+  <summary>Certifications &amp; Training (IIT Jodhpur · IBM · University of Michigan)</summary>
 
-<!-- MIDDLE: PANEL -->
-<td width="34%" align="center" valign="middle">
+- **Cybersecurity Certificate Program** — IIT Jodhpur, 2024
+- **Cybersecurity Tools & Cyberattacks** — IBM, 2022
+- **Operating Systems: Overview, Administration & Security** — IBM, 2022
+- **Cybersecurity Compliance Framework, Standards & Regulations** — IBM, 2022
+- **Python for Everybody** — Coursera (University of Michigan), 2022
+
+</details>
+
+---
+
+## GitHub Activity
+
+<p align="center">
   <a href="https://github.com/ChiragSharma-DEV">
-    <img src="./assets/collab-panel.svg" width="210" alt="" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChiragSharma-DEV&theme=github_dark" width="100%" alt="ChiragSharma-DEV GitHub contribution summary and repository statistics" />
   </a>
-</td>
-
-<!-- RIGHT: CONTACT -->
-<td width="33%" valign="top" align="center">
-
-<h2>📫 Contact</h2>
-
-<br />
-
-<a href="https://github.com/ChiragSharma-DEV">
-  <img src="https://img.shields.io/badge/GitHub-ChiragSharma--DEV-36BCF7?style=for-the-badge&logo=github" alt="" />
-</a>
-<br /><br />
-
-<a href="mailto:chiragsharma9998@gmail.com">
-  <img src="https://img.shields.io/badge/email-chiragsharma9998%40gmail.com-red?style=for-the-badge&logo=gmail" alt="" />
-</a>
-<br /><br />
-
-<a href="https://www.linkedin.com/in/chirag-sharma2005/">
-  <img src="https://img.shields.io/badge/linkedin-chirag--sharma2005-blue?style=for-the-badge&logo=linkedin" alt="" />
-</a>
-
-</td>
-
-</tr>
-</table>
-
-<p align="center">
-  <img src="./assets/divider-pulse.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-  ⚡ Turning hard theory into secure, verifiable tools people actually use
-</p>
-<p align="center">
-  Star ⭐ the repos if they helped you!
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="" />
 </p>
