@@ -2,7 +2,7 @@
 
 # Chirag Sharma
 
-**Full-Stack, AWS & GenAI Engineer** · B.Tech CSE (2024–2028) at Acropolis Institute of Technology & Research
+**Full-Stack, AWS & GenAI Engineer** · B.Tech CSE (2024–2028), Acropolis Institute of Technology & Research  
 Software Lead @ ACM Student Chapter · **Google Solution Challenge 2026 Global Semi-Finalist (Top 106 / 85,000)**
 
 `📍 Indore, India (IST · UTC+5:30)` · `Open to SWE / Backend / Cloud & AI Internships (Remote & Relocation)`
@@ -19,31 +19,31 @@ Software Lead @ ACM Student Chapter · **Google Solution Challenge 2026 Global S
 
 ## Featured Projects
 
-### 1. [Nyaya-Sahayak](https://github.com/ChiragSharma-DEV?tab=repositories) — *Team Lead & Developer*
+### 1. Nyaya-Sahayak — *Team Lead & Developer* *(Repo link pending / private)*
 - **Problem:** Manual contradiction detection and precedent lookup slow down Indian judicial research and legal drafting.
 - **Stack:** `AWS Bedrock`, `Textract`, `Lambda`, `OpenSearch`, `DynamoDB`, `API Gateway`, `Cognito`, `KMS`, `CloudTrail`, `CloudFront`, `AWS CDK`
-- **Outcome:** Built an end-to-end serverless legal RAG and drafting pipeline with IaC provisioning (`AWS CDK`), encrypted storage (`KMS`), and audit logging (`CloudTrail`).
+- **Outcome:** Built an end-to-end serverless legal RAG and drafting pipeline with IaC provisioning (`AWS CDK`), KMS encryption, and CloudTrail audit logging.
 
 ### 2. [DecisionTwin](https://github.com/ChiragSharma-DEV/Decision-Twin) — *AI & Backend Architect*
-- **Problem:** Evaluating ML models for algorithmic bias and regulatory compliance often requires exposing sensitive data to external APIs.
+- **Problem:** Evaluating ML models for bias and compliance often exposes sensitive data to external APIs.
 - **Stack:** `Python`, `FastAPI`, `Node.js`, `Gemma 2 (Ollama)`, `Gemini 1.5 Pro`, `Vertex AI`, `React`, `PostgreSQL`, `scikit-learn`
-- **Outcome:** **Global Semi-Finalist, Google Solution Challenge 2026 (Top 106 of 85,000+ registrations)** — orchestrates dual-backend AI agents for local privacy-preserving stress tests and RBI-compliant audit reports.
+- **Outcome:** Orchestrates dual-backend AI agents for local, privacy-preserving stress tests and RBI-aligned audit reports.
 
 ### 3. [Manasvi-Foods](https://github.com/ChiragSharma-DEV/Manasvi-Foods) — *Full-Stack Engineer*
 - **Problem:** Multi-tenant restaurant operations require strict data isolation, offline resilience, and accurate GST billing.
 - **Stack:** `React`, `TypeScript`, `Node.js`, `Express`, `PostgreSQL (RLS)`, `Docker`, `PWA`, `Vitest`, `Playwright`
-- **Outcome:** Shipped a production-grade QR ordering, inventory, and GST platform backed by **300+ unit & concurrency tests** and end-to-end Playwright coverage.
+- **Outcome:** Shipped QR ordering, inventory, and GST workflows backed by **300+ unit and concurrency tests** plus Playwright E2E coverage.
 
 ### 4. [Hackove](https://github.com/ChiragSharma-DEV/Hackove) — *Platform Engineer*
-- **Problem:** Running hackathons across team formation, submissions, judging, and live leaderboards fragments across disconnected tools.
+- **Problem:** Team formation, submissions, judging, and leaderboards fragment across disconnected hackathon tools.
 - **Stack:** `Next.js`, `React`, `TypeScript`, `Bun`, `Turborepo`, `PostgreSQL`, `Drizzle ORM`, `Better Auth`, `Docker Compose`
-- **Outcome:** Built a containerized monorepo with role-based authorization, automated SQL migrations/seeding, similarity detection, and API integrity tests.
+- **Outcome:** Built a containerized monorepo with RBAC, automated SQL migrations/seeding, similarity checks, and API integrity tests.
 
 <details>
-  <summary>Additional shipped project &amp; deep architecture notes (AGNITIA-TERRA06)</summary>
+  <summary>Additional project &amp; verification notes (AGNITIA-TERRA06)</summary>
 
 - **[AGNITIA-TERRA06](https://github.com/ChiragSharma-DEV/AGNITIA-TERRA06)** — Infrastructure and energy forecasting platform using `FastAPI`, `LightGBM`, `scikit-learn`, `PostgreSQL`, `Next.js`, and `Docker Compose` with replay demos and geospatial analytics.
-- **Security & Verification Practices:** PostgreSQL Row-Level Security (RLS) for multi-tenant isolation, JWT/OAuth2/Better Auth RBAC, property-based testing (`fast-check`), and containerized test environments (`Testcontainers`, `MongoDB Memory Server`).
+- **Verification:** PostgreSQL Row-Level Security (RLS) for tenant isolation, JWT/OAuth2/Better Auth RBAC, property-based testing (`fast-check`), and isolated test runners (`Testcontainers`, `MongoDB Memory Server`).
 
 </details>
 
@@ -69,7 +69,7 @@ Software Lead @ ACM Student Chapter · **Google Solution Challenge 2026 Global S
 - **Backend:** Node.js, Express.js, Spring Boot, FastAPI, Flask, Streamlit, Gunicorn, Java Maven, Socket.IO
 - **Databases & ORMs:** PostgreSQL, Supabase, MongoDB, MongoDB Atlas, Mongoose, DynamoDB, SQLite, H2, Drizzle ORM, JPA/Hibernate, SQLModel
 - **AI / ML:** Google Gemini, Vertex AI, Google AI Studio, Ollama, OpenRouter, Gemma 2, LlamaIndex, Sentence Transformers, FAISS, XGBoost, LightGBM, scikit-learn, Fairlearn, NumPy, Pandas, NetworkX, Pvlib
-- **Security & Auth:** Ethical Hacking, CTFs, Compliance Frameworks & Standards, JWT, OAuth2, Better Auth, Supabase Auth, Firebase
+- **Auth & Security Tooling:** JWT, OAuth2, Better Auth, Supabase Auth, Firebase, compliance-aware RBAC
 - **Testing & Tooling:** Playwright, Vitest, Jest, Pytest, Supertest, Mocha, Sinon, Fast-check, Testcontainers, MongoDB Memory Server, ESLint, Prettier, Biome, Ruff, Husky, Postman
 
 </details>
@@ -78,10 +78,10 @@ Software Lead @ ACM Student Chapter · **Google Solution Challenge 2026 Global S
 
 ## Experience & Leadership
 
-- **Software Lead — ACM Student Chapter, Acropolis Institute of Technology & Research** (`Oct 2026 – Present`)
-  Lead the chapter's software projects, engineering standards, and technical activities for student developers.
-- **Cybersecurity Engineer — ACM Student Chapter, Acropolis Institute of Technology & Research** (`Oct 2025 – Oct 2026`)
-  Organized **Hackathon Prayatna 3.0** (`1,600+` online registrations, `250+` offline participants) and ran a **Capture the Flag (CTF)** competition (`200+` registrations) alongside hands-on security labs.
+- **Software Lead — ACM Student Chapter, Acropolis Institute of Technology & Research** (`Oct 2026 – Present`)  
+  Lead chapter software initiatives, engineering standards, and technical sessions.
+- **Cybersecurity Engineer — ACM Student Chapter, Acropolis Institute of Technology & Research** (`Oct 2025 – Oct 2026`)  
+  Co-ran **Hackathon Prayatna 3.0** (`1,600+` online registrations, `250+` offline participants) and a **CTF** (`200+` registrations) with hands-on security labs.
 
 ---
 
@@ -91,33 +91,33 @@ Software Lead @ ACM Student Chapter · **Google Solution Challenge 2026 Global S
   <img src="./assets/hackathon-global.svg" width="100%" alt="Global Hackathon Honors: Google Solution Challenge 2026 Top 106 of 85,000 and AI for Bharat Top 600 of 96,000" />
 </p>
 
-### National Hackathon Awards
-- **1st Prize — Prelude to Codespire 3.0:** Built and presented *RepoMind* within the hackathon timeframe.
-- **2nd Prize — Gemini Builder Day:** Built *Aura* with a focus on responsive UI/UX engineering.
-- **3rd Prize — Hackvento (IET DAVV):** Developed *JalRakshak*, a high-impact technical prototype.
-- **Finalist — MSME Idea Hackathon 6.0:** Built *SatyaFlow*, an AI-powered RegTech & AML intelligence platform.
-- **Top 20 Finalist — Solvex E-Summit (600+ teams):** Pitched a startup product directly to Venture Capitalists.
+- **Global Honors:** Google Solution Challenge 2026 Semi-Finalist (Top 106 / 85,000+) · AI for Bharat (Top 600 / 96,000).
+- **National Awards:** 1st — Prelude to Codespire 3.0 (*RepoMind*) · 2nd — Gemini Builder Day (*Aura*) · 3rd — Hackvento (*JalRakshak*) · Finalist — MSME Idea Hackathon 6.0 (*SatyaFlow*) · Top 20 Finalist — Solvex E-Summit (600+ teams).
 
 ### Research Publications
+
 <p align="center">
   <img src="./assets/research-highlights.svg" width="100%" alt="Research Publications: A Multimodal AI-Based Smart Glasses Framework (Acroset 2026) and Formal Design of an Automated Toll Collection System Using DFA (ICTBIG 2026)" />
 </p>
+
+- *A Multimodal AI-Based Smart Glasses Framework* — Acroset 2026 *(add DOI/preprint link if available)*
+- *Formal Design of an Automated Toll Collection System Using DFA* — ICTBIG 2026 *(add DOI/preprint link if available)*
 
 ---
 
 ## Education & Certifications
 
 - **B.Tech, Computer Science & Engineering** — Acropolis Institute of Technology & Research (`2024 – 2028`) · `CGPA 7.30`
-- **Diploma, Computer Science & Engineering** — Dhar Polytechnic College, Dhar, MP (`2025`) · `CGPA 8.01`
+- **Diploma, Computer Science & Engineering** — Dhar Polytechnic College, Dhar, MP (completed `2025`, prior/lateral track) · `CGPA 8.01`
 
 <details>
   <summary>Certifications &amp; Training (IIT Jodhpur · IBM · University of Michigan)</summary>
 
-- **Cybersecurity Certificate Program** — IIT Jodhpur, 2024
-- **Cybersecurity Tools & Cyberattacks** — IBM, 2022
-- **Operating Systems: Overview, Administration & Security** — IBM, 2022
-- **Cybersecurity Compliance Framework, Standards & Regulations** — IBM, 2022
-- **Python for Everybody** — Coursera (University of Michigan), 2022
+- **Cybersecurity Certificate Program** — IIT Jodhpur (2024)
+- **Cybersecurity Tools & Cyberattacks** — IBM (2022)
+- **Operating Systems: Overview, Administration & Security** — IBM (2022)
+- **Cybersecurity Compliance Framework, Standards & Regulations** — IBM (2022)
+- **Python for Everybody** — Coursera / University of Michigan (2022)
 
 </details>
 
